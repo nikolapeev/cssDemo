@@ -1,0 +1,126 @@
+.heading-blue {
+  font-size: 32px;
+  color: blue;
+}
+
+.heading-center-bold {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Paragraphs */
+.paragraph-red {
+  color: red;
+}
+
+.paragraph-large {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.paragraph-uppercase {
+  text-transform: uppercase;
+}
+
+.paragraph-spacing {
+  letter-spacing: 2px;
+}
+
+.paragraph-italic {
+  font-style: italic;
+}
+
+/* Span */
+.highlight-span {
+  background-color: yellow;
+}
+
+/* Divs */
+.padded-div {
+  padding: 20px;
+  background-color: lightgray;
+}
+
+.bordered-div {
+  margin: 30px;
+  border: 2px solid black;
+}
+
+/* Link */
+.link-green {
+  color: green;
+  text-decoration: none;
+}
+
+/* List Items */
+.list-item-padding {
+  padding: 10px;
+}
+
+.list-item-square {
+  list-style-type: square;
+}
+
+.list-item-large {
+  font-size: 18px;
+}
+
+/* Ordered List Items */
+.ol-item-indent {
+  margin-left: 20px;
+}
+
+.ol-item-bold {
+  font-weight: bold;
+}
+
+.ol-item-purple {
+  color: purple;
+}
+
+/* Image */
+.profile-image {
+  width: 150px;
+  border-radius: 50%;
+}
+
+/* Table */
+.table-header-gray {
+  background-color: gray;
+}
+
+.table-header-padding {
+  padding: 10px;
+}
+
+.table-data-bordered {
+  border: 1px solid black;
+}
+
+.table-data-center {
+  text-align: center;
+}
+
+/* Section */
+.styled-section {
+  background-color: lightblue;
+  padding: 20px;
+}
+
+/* Article */
+.styled-article {
+  margin: 40px auto;
+  text-align: justify;
+}
+
+/* Form */
+.styled-form {
+  margin-top: 20px;
+  padding: 10px;
+}
+
+/* Footer */
+.footer-text {
+  font-size: 14px;
+  text-align: center;
+}
